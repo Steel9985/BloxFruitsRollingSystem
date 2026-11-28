@@ -1,14 +1,14 @@
 import java.util.*;
 public class BloxFruitsRollingSystem
 {
-    // aye, I want you to work on this try
+    // aye, code.. work!
     static Scanner sc = new Scanner (System.in);
 
     static final String[] TYPES = {"rocket", "ice", "magma", "buddha", "magnet", "kitsune", "dragon east", "dragon west"};
 
     static String rollFruit(Random rn)
     {
-        int randomNumber = rn.nextInt(1,6010);   // 1 to 6009
+        int randomNumber = rn.nextInt(1,6010);
         String fruit;
 
         if (randomNumber >= 1 && randomNumber <= 2000)
@@ -54,7 +54,7 @@ public class BloxFruitsRollingSystem
         else
         {
             System.out.println("U are soo unlucky that the program refuses to work, dont buy a lottery now, and try again later I guss... 😭");
-            fruit = "none 😭";
+            fruit = "none 😭"; // the chances of this happening are low("chances may be low but never zero my friend - Steel"), but just incase
         }
         return fruit;
     }
@@ -63,7 +63,7 @@ public class BloxFruitsRollingSystem
     {
         if(fruit.equals("rocket"))
         {
-            System.out.println("dont be sad son!⛈️ try again later");
+            System.out.println("dont be sad bro!⛈️ try again later");
         }
         else if(fruit.equals("ice"))
         {
@@ -110,7 +110,7 @@ public class BloxFruitsRollingSystem
         while(true)
         {
             System.out.print("\nwhat do you want to do? (roll / inv / unstore / leave) : ");
-            String cmd = sc.nextLine().trim().toLowerCase();               // cmd
+            String cmd = sc.nextLine().trim().toLowerCase();                                       //  here: cmd..
 
             if(cmd.equals("roll"))
             {
@@ -143,7 +143,7 @@ public class BloxFruitsRollingSystem
             }
             else
             {
-                System.out.println("shame on you for not entering which is not asked - have some common sence 😤");
+                System.out.println("shame on you for not entering which is not asked - have some common sence 😤, hehe just joking sorry, please enter whichever is asked");
             }
         }
 
@@ -163,7 +163,7 @@ public class BloxFruitsRollingSystem
             this.count = 0;
         }
 
-        // heheahaha, I'm evil hahahaha
+        // ...
         int priceOf(String fruit)
         {
             if(fruit.equals("rocket"))           return 2;
@@ -207,7 +207,7 @@ public class BloxFruitsRollingSystem
 
                 if(optStore.equals("n"))
                 {
-                    System.out.println("k,cya!");
+                    System.out.println("k,cya");
                 }
                 else if(optStore.equals("y"))
                 {
@@ -215,11 +215,11 @@ public class BloxFruitsRollingSystem
                     {
                         inventory[count] = fruit;
                         count++;
-                        System.out.println("cool!");
+                        System.out.println("cool!, :Fruit Stored!:");
                     }
                     else
                     {
-                        System.out.println("yo, your inventory is full");
+                        System.out.println("yo, your inventory is full!, how long have you been on this?, dw mate I will add a feature particularly for people like you");
                     }
                 }
                 else
@@ -253,7 +253,7 @@ public class BloxFruitsRollingSystem
         {
             if(count == 0)
             {
-                System.out.println("U have nothing stored!");
+                System.out.println("U have nothing stored!, try rolling a fruit and store, to see your stored fruits");
                 return;
             }
 
@@ -264,7 +264,7 @@ public class BloxFruitsRollingSystem
             int have = countOf(fruit);
             if(have == 0)
             {
-                System.out.println("U dont have any " + fruit + " fruit stored.");
+                System.out.println("U dont have any " + fruit + " fruit stored..");
                 return;
             }
 
@@ -286,7 +286,7 @@ public class BloxFruitsRollingSystem
                 return;
             }
 
-            // dear program, please work
+            // dear program, please work 😇
             int write = 0;
             int removed = 0;
             for(int read = 0; read < count; read++)
