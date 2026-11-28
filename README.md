@@ -7,7 +7,7 @@ A small, fan-made text game inspired by **Blox Fruits**. Roll for random fruits,
  --> Roll for different fruits, where rare fruits are harder to get \
  --> Start with $100, and spend $10 each time you roll \
  --> Sell a fruit for cash or save it in your inventory for later \
- --> Check your inventory and take fruits out whenever you want \
+ --> Check your inventory and take fruits out whenever you want 
 
 ## What you need
 
@@ -27,7 +27,7 @@ java BloxFruitsRollingSystem
    --> `roll` –> Spend $10 to get a random fruit \
    --> `inv` –> See your money and all your saved fruits \
    --> `unstore` -> Take a fruit out of your inventory \
-   --> `leave` –> Quit the game \
+   --> `leave` –> Quit the game 
 
 ## To be added
 
