@@ -4,8 +4,8 @@ A small, fan-made text game inspired by **Blox Fruits**. Roll for random fruits,
 
 ## Features
 
- --> Roll for different fruits, where rare fruits are harder to get
- --> Start with $100, and spend $10 each time you roll
+ --> Roll for different fruits, where rare fruits are harder to get \
+ --> Start with $100, and spend $10 each time you roll \
  --> Sell a fruit for cash or save it in your inventory for later
  --> Check your inventory and take fruits out whenever you want
 
