@@ -32,7 +32,7 @@ java BloxFruitsRollingSystem
 ## To be added
 
 --> **Save your progress:-** Keep your money and stored fruits saved even after you close the game, so you don't have to start over every time. \
---> **Stop unstored fruits from disappearing:-** Fix the unstore option so if you take a fruit out of your inventory and decide not to sell it, it goes safely back into your \ inventory instead of vanishing. \
+--> **Stop unstored fruits from disappearing:-** Fix the unstore option so if you take a fruit out of your inventory and decide not to sell it, it goes safely back into your  inventory instead of vanishing. \
 --> **Fix typos during choices:-** If you accidentally type the wrong letter when asked `y/n`, ask the question again instead of losing your fruit. 
 
 ## Note
